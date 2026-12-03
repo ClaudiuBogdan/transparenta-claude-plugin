@@ -7,7 +7,6 @@ The plugin also bundles one skill, `compare-municipal-spending`. It guides Claud
 ## What is included
 
 - `.claude-plugin/plugin.json` — the plugin manifest.
-- `.claude-plugin/icon.png` — the Transparenta.eu brand icon (1254 × 1254 PNG).
 - `.mcp.json` — the single remote MCP server, `https://transparenta.eu/mcp`.
 - `skills/compare-municipal-spending/SKILL.md` — the sourced spending comparison skill.
 - `LICENSE` — Apache License 2.0.
