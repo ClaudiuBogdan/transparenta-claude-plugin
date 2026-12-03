@@ -1,0 +1,13 @@
+{
+  "name": "transparenta-eu",
+  "version": "1.0.0",
+  "description": "Read-only access to Romanian public records on Transparenta.eu: municipal budgets, public procurement and territorial reference data, with a skill for sourced spending comparisons.",
+  "author": {
+    "name": "Transparenta.eu",
+    "url": "https://transparenta.eu"
+  },
+  "homepage": "https://transparenta.eu/connect/mcp",
+  "privacyPolicyUrl": "https://transparenta.eu/privacy",
+  "license": "Apache-2.0",
+  "keywords": ["romania", "public-data", "budgets", "procurement", "mcp"]
+}

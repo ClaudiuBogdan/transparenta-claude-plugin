@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "transparenta-eu": {
+      "type": "http",
+      "url": "https://transparenta.eu/mcp"
+    }
+  }
+}
